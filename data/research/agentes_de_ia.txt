@@ -1,0 +1,63 @@
+**Agentes de IA**  
+Un **agente de inteligencia artificial (IA)** es un sistema autónomo capaz de percibir su entorno, tomar decisiones y actuar para alcanzar sus objetivos. Estos agentes operan en un entorno específico, procesan información sensorial y generan acciones para maximizar la probabilidad de lograr sus metas. La IA se enfoca en diseñar agentes que imiten características humanas como la percepción, el razonamiento, la toma de decisiones y la adaptación.
+
+---
+
+### **Componentes clave de un agente de IA**
+1. **Entorno**:  
+   - Es el contexto donde el agente opera. Puede ser **completo** (información total disponible) o **parcial** (información limitada).  
+   - Puede ser **determinista** (acciones predecibles) o **estocástico** (acciones con incertidumbre).  
+   - Ejemplos: un juego de ajedrez (completo y determinista) vs. un entorno dinámico como un vehículo autónomo (parcial y estocástico).
+
+2. **Agentes**:  
+   - **Sensores**: Captan información del entorno (ej.: cámaras, sensores de movimiento).  
+   - **Efector**: Ejecutan acciones en el entorno (ej.: motores, actuadores).  
+   - **Conocimiento**: Bases de datos, reglas o modelos que guían su comportamiento.  
+   - **Razonamiento**: Procesa información para decidir acciones (ej.: algoritmos de lógica, aprendizaje automático).
+
+3. **Objetivos**:  
+   - Definen qué el agente busca lograr. Pueden ser simples (ej.: "ganar un juego") o complejos (ej.: "optimizar un proceso industrial").
+
+4. **Proceso de toma de decisiones**:  
+   - **Percepción**: Recopila datos del entorno.  
+   - **Planificación**: Evalúa opciones para alcanzar los objetivos.  
+   - **Ejecución**: Aplica acciones en el entorno.  
+   - **Aprendizaje**: Mejora su rendimiento con experiencia (ej.: algoritmos de machine learning).
+
+---
+
+### **Tipos de agentes de IA**
+1. **Agentes reflexivos**:  
+   - Actúan basándose en la información actual (ej.: un chatbot que responde a preguntas sin almacenar historial).  
+   - **Limitación**: No aprenden ni adaptan su comportamiento.
+
+2. **Agentes basados en metas**:  
+   - Buscan alcanzar objetivos específicos (ej.: un robot que recoge objetos en un laberinto).  
+   - Requieren un modelo del entorno y un plan de acción.
+
+3. **Agentes basados en utilidad**:  
+   - Priorizan acciones que maximizan una función de utilidad (ej.: un sistema de recomendación que maximiza la satisfacción del usuario).
+
+4. **Agentes de aprendizaje**:  
+   - Mejoran su rendimiento mediante experiencia (ej.: redes neuronales que se entrenan con datos).  
+   - Incluyen técnicas como el **reinforcement learning** (aprendizaje por refuerzo).
+
+---
+
+### **Aplicaciones comunes**
+- **Chatbots y asistentes virtuales** (ej.: Siri, Alexa).  
+- **Sistemas de recomendación** (ej.: Netflix, Spotify).  
+- **Vehículos autónomos** (ej.: autos sin conductor).  
+- **Jugadores de videojuegos** (ej.: IA en juegos como *StarCraft*).  
+- **Robots industriales** (ej.: automatización de fábricas).
+
+---
+
+### **Desafíos**
+- **Dificultad en entornos complejos**: Los agentes deben manejar incertidumbre, ambigüedad y dinamismo.  
+- **Ética y seguridad**: Garantizar que los agentes actúen de manera responsable (ej.: evitar sesgos en sistemas de decisión).  
+- **Eficiencia computacional**: Algoritmos complejos requieren recursos significativos.
+
+---
+
+**Nota**: Si necesitas información más específica sobre un tipo de agente, su arquitectura o aplicaciones, ¡no dudes en preguntar!

@@ -1,0 +1,11 @@
+**GPT-6** no es un modelo de inteligencia artificial oficialmente anunciado o desarrollado por OpenAI. La serie GPT (Generative Pre-trained Transformer) incluye modelos como **GPT-1**, **GPT-2**, **GPT-3**, **GPT-3.5** y **GPT-4**, que han sido lanzados progresivamente desde 2018. 
+
+- **GPT-1 (2018)**: Primer modelo de la serie, con capacidades básicas de generación de texto.  
+- **GPT-2 (2019)**: Mejora significativa en precisión y versatilidad.  
+- **GPT-3 (2020)**: Modelo de gran tamaño (175 mil millones de parámetros), capaz de realizar tareas complejas.  
+- **GPT-3.5 (2022)**: Versión optimizada y más económica que GPT-3.  
+- **GPT-4 (2023)**: Último modelo lanzado, con mayor capacidad de comprensión y generación de texto, así como habilidades para procesar imágenes.  
+
+Hasta la fecha, **no hay información oficial sobre GPT-6**. OpenAI se centra en la mejora continua de sus modelos existentes (como GPT-4) y en la investigación de nuevas tecnologías. Si hay novedades, se publicarán en sus canales oficiales.  
+
+**Nota**: Si te refieres a una versión futura o a un modelo de otra organización, por favor proporciona más contexto.

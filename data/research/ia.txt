@@ -1,0 +1,35 @@
+La **Inteligencia Artificial (IA)** es una rama de la **ciencia de la computación** que se enfoca en desarrollar sistemas y máquinas capaces de realizar tareas que normalmente requieren **inteligencia humana**, como el razonamiento, la percepción, el aprendizaje, la resolución de problemas y la comprensión del lenguaje. Su objetivo es replicar aspectos de la inteligencia humana mediante algoritmos, datos y procesamiento computacional.
+
+### **¿Cómo funciona la IA?**
+La IA se basa en técnicas como:
+- **Aprendizaje automático (Machine Learning)**: sistemas que mejoran su rendimiento al analizar datos sin ser programados explícitamente.
+- **Procesamiento del lenguaje natural (NLP)**: permite que las máquinas comprendan y generen texto humano.
+- **Visión por computadora**: análisis de imágenes y videos para identificar patrones.
+- **Razonamiento lógico y heurístico**: simulación de decisiones basadas en reglas o experiencias.
+
+### **Tipos de IA**
+1. **IA débil (o limitada)**:  
+   - Se enfoca en tareas específicas (ejemplo: asistentes virtuales como Siri o Alexa).  
+   - No supera la capacidad humana en áreas particulares.  
+
+2. **IA fuerte (o general)**:  
+   - Pretende replicar la inteligencia humana en su totalidad (ejemplo: un sistema que pueda resolver problemas complejos, crear arte o tomar decisiones éticas).  
+   - Aún no existe; es un objetivo teórico y de investigación.
+
+### **Aplicaciones comunes de la IA**
+- **Asistentes virtuales**: para gestionar tareas diarias.  
+- **Recomendaciones personalizadas**: en plataformas como Netflix o Spotify.  
+- **Autonomía en vehículos**: como los coches autónomos.  
+- **Diagnósticos médicos**: análisis de imágenes médicas para detectar enfermedades.  
+- **Robótica**: máquinas que realizan tareas en fábricas o entornos peligrosos.
+
+### **Desafíos y riesgos**
+- **Ética**: problemas como el sesgo en algoritmos, privacidad de datos y uso indebido (ejemplo: generación de contenido falso).  
+- **Impacto laboral**: reemplazo de empleos en ciertos sectores.  
+- **Dependencia de datos**: la IA requiere grandes volúmenes de datos de calidad, lo que puede generar desigualdades.  
+- **Limitaciones técnicas**: la IA no puede replicar la creatividad humana o la intuición.
+
+### **Futuro de la IA**
+La IA sigue evolucionando, con avances en **IA generativa** (como modelos de lenguaje) y **IA explicativa** (para hacer más transparentes las decisiones de las máquinas). Sin embargo, su desarrollo debe ser **responsable**, con regulaciones que equilibren innovación y seguridad.
+
+Si tienes dudas específicas sobre algún aspecto de la IA, ¡no dudes en preguntar!
