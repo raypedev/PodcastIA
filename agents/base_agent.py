@@ -1,23 +1,21 @@
-from config.settings import PROMPTS_DIR
+from pathlib import Path
+
 from services.llm_service import LLMService
 
 
 class BaseAgent:
 
-    def __init__(self, prompt_file: str):
+    def __init__(self, prompt_path):
 
         self.llm = LLMService()
 
-        self.prompt = (
-            PROMPTS_DIR / prompt_file
-        ).read_text(encoding="utf-8")
+        self.system = Path(prompt_path).read_text(
+            encoding="utf-8"
+        )
 
-    def ask(self, text: str):
+    def ask(self, task: str):
 
-        full_prompt = f"""
-{self.prompt}
-
-{text}
-"""
-
-        return self.llm.ask(full_prompt)
+        return self.llm.ask(
+            prompt=task,
+            system=self.system
+        )
